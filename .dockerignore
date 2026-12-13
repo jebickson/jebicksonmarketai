@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+.pg-test*
+.uv-cache
+.npm-cache
+**/.env
+**/.env.*
+**/__pycache__
+**/*.sqlite3*
+frontend
+docs
